@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+#hey, it's me trying to learn
 <!--
 **theodorebatalis-999/theodorebatalis-999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
